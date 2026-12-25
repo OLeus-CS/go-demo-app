@@ -83,7 +83,7 @@ vim Container
 
 The chart uses the Schema 2 Ambassador image `1.14.4`, which can be pulled by containerd 2.1. The Kubernetes Service keeps port `80` and forwards to Ambassador's HTTP listener on `8080`, so port-forward with `kubectl -n demo port-forward svc/ambassador 8080:80`.
 
-	git clone https://github.com/den-vasyliev/go-demo-app.git
+	git clone https://github.com/OLeus-CS/go-demo-app.git
 	cd go-demo-app
 	helm template ./helm --namespace demo --name demo |k apply -f -
 	watch kubectl get po,svc -n demo
@@ -258,7 +258,7 @@ For the API upgrade exercise, deploy the new image as a QA canary and send `x-mo
 ### source-to-url
 	kn deploy \
     	--service k8s-art \
-	    --git-url https://github.com/den-vasyliev/go-demo-app \
+	    --git-url https://github.com/OLeus-CS/go-demo-app \
 	    --git-revision master \
 	    --service-account serv-acct1 \
 	    --image index.docker.io/denvasyliev/k8s-art-k 
