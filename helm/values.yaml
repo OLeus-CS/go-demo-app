@@ -4,7 +4,7 @@ app:
   port: 80
 image:
   name: ghcr.io/oleus-cs/go-demo-app
-  tag: build-599e1af
+  tag: build-fc8b2fa
 front:
   version: 3.0.1
   replicas: 1
