@@ -28,6 +28,7 @@ metadata:
 spec:
   parentRefs:
     - name: {{ .Values.gateway.parentGateway }}
+      namespace: {{ .Values.gateway.parentNamespace }}
   hostnames:
     - {{ .Values.gateway.hostname | quote }}
   rules:
